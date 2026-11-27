@@ -108,7 +108,7 @@ Dataset columns:
 - Sales
 
 **Note:** The dataset is synthetic and does not represent actual company transactions.
-
+ 
 ## Learning Outcomes
 
 - Data cleaning and exploration using Pandas.

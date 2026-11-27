@@ -4,7 +4,7 @@ A beginner-friendly Python Data Analytics project that analyzes 10,000 synthetic
 
 ## Features
 
-- Generates a synthetic sales dataset with 10,000 records.
+- Generates a synthetic sales dataset with 10,000 records. 
 - Calculates total revenue, orders, units sold, and average order value.
 - Performs product-wise sales analysis.
 - Performs region-wise revenue analysis.

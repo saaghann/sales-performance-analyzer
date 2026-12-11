@@ -3,7 +3,7 @@ import pandas as pd
 import random
 from datetime import datetime, timedelta
 
-random.seed(42)
+random.seed(42)    
 
 products = {
     "Laptop": ("Electronics", 45000, 85000),

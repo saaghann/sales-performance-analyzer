@@ -16,7 +16,7 @@ A beginner-friendly Python Data Analytics project that analyzes 10,000 synthetic
 ## Technologies Used
 
 - Python
-- Pandas
+- Pandas   
 - Matplotlib
 - CSV
 - Data Analysis

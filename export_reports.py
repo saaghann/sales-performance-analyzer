@@ -3,7 +3,7 @@ import pandas as pd
 import os
 
 # Load dataset
-df = pd.read_csv("data/sales.csv")
+df = pd.read_csv("data/sales.csv")  
 df["Date"] = pd.to_datetime(df["Date"])
 df["Month"] = df["Date"].dt.to_period("M").astype(str)
 

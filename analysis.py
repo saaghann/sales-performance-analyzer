@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 # Load dataset
 df = pd.read_csv("data/sales.csv")
     
-# Convert date
+# Convert date 
 df["Date"] = pd.to_datetime(df["Date"])
 
 # Create month column

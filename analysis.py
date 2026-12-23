@@ -7,7 +7,7 @@ df = pd.read_csv("data/sales.csv")
     
 # Convert date 
 df["Date"] = pd.to_datetime(df["Date"])
-
+ 
 # Create month column
 df["Month"] = df["Date"].dt.to_period("M")
 
